@@ -1,6 +1,10 @@
-# Quan ly cong viec
+# API Quản lí công việc
 
 REST API quản lý công việc, xây dựng bằng FastAPI. API hỗ trợ tài khoản người dùng, xác thực Bearer JWT, CRUD công việc, lọc, sắp xếp và phân trang. Mỗi người dùng chỉ có thể xem và thay đổi công việc của chính mình.
+
+<img width="1476" height="980" alt="image" src="https://github.com/user-attachments/assets/38a649ad-2572-407a-a5ec-0c541b98d4e7" />\
+<img width="1467" height="828" alt="image" src="https://github.com/user-attachments/assets/99df9920-5538-4ce8-adac-f95649449c8e" />
+
 
 ## Tính năng
 

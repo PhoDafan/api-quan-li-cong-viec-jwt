@@ -161,8 +161,3 @@ Hoặc chạy trực tiếp bằng Python trong môi trường ảo:
 ```
 
 Test bao gồm đăng ký/đăng nhập, xác thực, CRUD công việc, phân quyền giữa hai người dùng và validation query. Mỗi test dùng SQLite trong bộ nhớ riêng; test không cần đọc hoặc ghi `app.db`.
-
-## GitHub About
-
-- **Mô tả một dòng:** REST API quản lý công việc với FastAPI, JWT, CRUD, lọc và phân trang.
-- **Topics:** `fastapi`, `python`, `sqlalchemy`, `sqlite`, `rest-api`, `jwt`, `task-management`, `pytest`
